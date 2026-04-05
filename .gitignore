@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables (CRITICAL - never commit these)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime
+.tmp
+temp/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Database files (local/development only)
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache & Local
+.cache/
+.local/
+.nyc_output/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+coverage/
+lcov.info
+test-results/
+.nyc_output/
+
+# API Keys & Secrets
+*.key
+*.pem
+secrets.json
+
+# Optional npm packages
+.npm
+
+# REPL history
+.node_repl_history

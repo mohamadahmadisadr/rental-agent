@@ -1,0 +1,73 @@
+[
+  {
+    "id": "listing-1",
+    "title": "Modern 2BR/1BA Downtown Apartment",
+    "price": 1500,
+    "location": "Downtown, New York, NY",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "sqft": 850,
+    "description": "Beautiful modern apartment in the heart of downtown. Hardwood floors, stainless steel appliances, in-unit laundry. Close to public transit and shops.",
+    "link": "https://example.com/listing-1",
+    "contact": {
+      "name": "Jane Smith",
+      "phone": "+1-555-0101",
+      "email": "jane@example.com"
+    },
+    "amenities": ["WiFi", "Parking", "Laundry", "Gym", "Pet-friendly"],
+    "posted_date": "2026-04-01T10:00:00Z"
+  },
+  {
+    "id": "listing-2",
+    "title": "Spacious 3BR/2BA Suburban Home",
+    "price": 2200,
+    "location": "Suburbs, New York, NY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sqft": 1200,
+    "description": "Large suburban house with backyard, garage, and updated kitchen. Perfect for families.",
+    "link": "https://example.com/listing-2",
+    "contact": {
+      "name": "John Doe",
+      "phone": "+1-555-0102",
+      "email": "john@example.com"
+    },
+    "amenities": ["Garage", "Yard", "Updated Kitchen"],
+    "posted_date": "2026-04-02T14:30:00Z"
+  },
+  {
+    "id": "listing-3",
+    "title": "Cozy Studio Near Transit",
+    "price": 950,
+    "location": "Midtown, New York, NY",
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "sqft": 400,
+    "description": "Efficient studio apartment with open floor plan. Steps away from subway station.",
+    "link": "https://example.com/listing-3"
+  },
+  {
+    "id": "listing-4",
+    "title": "Premium 2BR/2BA with Views",
+    "price": 2800,
+    "location": "Upper West Side, New York, NY",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "sqft": 950,
+    "description": "High-end apartment with panoramic city views, hardwood floors, and premium finishes.",
+    "link": "https://example.com/listing-4",
+    "amenities": ["City View", "Concierge", "Fitness Center", "Doorman"],
+    "posted_date": "2026-04-03T09:00:00Z"
+  },
+  {
+    "id": "listing-5",
+    "title": "Affordable 1BR in Queens",
+    "price": 1200,
+    "location": "Queens, New York, NY",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "description": "Nice apartment in a quiet neighborhood. Access to subway and local shops.",
+    "link": "https://example.com/listing-5",
+    "posted_date": "2026-04-04T11:15:00Z"
+  }
+]
